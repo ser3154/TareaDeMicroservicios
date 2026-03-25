@@ -1,0 +1,4 @@
+entidades\Producto.class
+servicios\OrdenResource.class
+clientes\ProductoServiceClient.class
+itson\orden\service\OrdenService.class
