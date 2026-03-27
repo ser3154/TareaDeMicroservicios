@@ -6,10 +6,7 @@ package servicios;
 
 
 import entidades.Producto;
-import jakarta.ws.rs.GET;
-import jakarta.ws.rs.Path;
-import jakarta.ws.rs.PathParam;
-import jakarta.ws.rs.Produces;
+import jakarta.ws.rs.*;
 import jakarta.ws.rs.core.MediaType;
 
 @Path("/productos")
@@ -19,6 +16,6 @@ public class ProductoResource {
     @GET
     @Path("/{id}")
     public Producto getProducto(@PathParam("id") Long id) {
-        return new Producto(id, "Laptop Gaming", 1500.00);
+        return Producto.findById(id);
     }
 }

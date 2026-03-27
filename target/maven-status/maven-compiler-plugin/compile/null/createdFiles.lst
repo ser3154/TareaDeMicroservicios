@@ -1,0 +1,5 @@
+entidades\Producto.class
+itson\producto\service\ProductoService.class
+servicios\OrdenResource.class
+entidades\DataLoader.class
+servicios\ProductoResource.class

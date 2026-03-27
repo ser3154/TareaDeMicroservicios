@@ -4,21 +4,29 @@
  */
 package entidades;
 
+import io.quarkus.hibernate.orm.panache.PanacheEntity;
+import jakarta.persistence.Entity;
+
 /**
  *
  * @author Serva
  */
-public class Producto {
+@Entity
+public class Producto extends PanacheEntity {
 
-    public Long id;
     public String nombre;
     public double precio;
+    public int stock;
 
-    public Producto() {}
+    public Producto() {
+    }
 
-    public Producto(Long id, String nombre, double precio) {
-        this.id     = id;
+    
+    public Producto(String nombre, double precio, int stock) {
         this.nombre = nombre;
         this.precio = precio;
+        this.stock = stock;
     }
+    
+    
 }
