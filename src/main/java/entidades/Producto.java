@@ -11,14 +11,14 @@ package entidades;
 public class Producto {
 
     public Long id;
-    public String nombre;
-    public double precio;
+    public String name;
+    public double price;
 
     public Producto() {}
 
-    public Producto(Long id, String nombre, double precio) {
-        this.id     = id;
-        this.nombre = nombre;
-        this.precio = precio;
+    public Producto(Long id, String name, double price) {
+        this.id = id;
+        this.name = name;
+        this.price = price;
     }
 }
